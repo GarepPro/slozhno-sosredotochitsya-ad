@@ -1,0 +1,1 @@
+Репозиторий проекта на GitHub - https://github.com/GarepPro/slozhno-sosredotochitsya-ad
